@@ -1,0 +1,10 @@
+/path/c2i_L_256.pt
+/path/c2i_XL_384.pt
+/path/Index_encoder_256.pt
+/path/Index_encoder_256_c2i.pt
+/path/vq_ds16_c2i.pt
+/path/vq_ds16_t2i.pt
+/path/to/
+/path/imagenet-val/
+/path/Gen_Image_Test/
+/Index_encoder/test/
